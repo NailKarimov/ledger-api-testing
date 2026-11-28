@@ -19,6 +19,8 @@ Database and authorization testing on a money service of our own. Every API answ
 actually stored in PostgreSQL**. Tokens come from our own OAuth 2.0 authorization server, so the tests can forge
 them.
 
+## At a glance
+
 |                        |                                                                                                                                                                                                                                 |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | own Ledger API (Fastify + PostgreSQL: accounts, deposits, idempotent transfers, a double-entry ledger) and own OAuth 2.0 server (ES256 JWT, PKCE, client credentials, rotating refresh tokens, JWKS)                            |
