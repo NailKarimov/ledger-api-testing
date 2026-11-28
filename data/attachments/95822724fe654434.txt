@@ -1,0 +1,7 @@
+GET http://127.0.0.1:41781/accounts/ffd584c6-2067-4c16-88cb-66e10def5925
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ffd584c6-2067-4c16-88cb-66e10def5925","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-11-28T21:09:25.753Z"}
