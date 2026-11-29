@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36311/accounts/abee3ddc-a98d-4f49-a4b6-2b465d3453d6/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"dbcee788-6330-4411-a8fc-524232fe9a86","kind":"deposit","from":null,"to":"abee3ddc-a98d-4f49-a4b6-2b465d3453d6","amount":"10.00","currency":"EUR","createdAt":"2026-11-29T03:10:38.537Z"}

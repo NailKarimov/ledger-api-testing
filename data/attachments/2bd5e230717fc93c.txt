@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44653/accounts/f70e388b-ca20-44c7-88ab-4edf3f478b9c/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (8 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"8f6b8cf9-e5d8-4d11-8ace-8e7905ee799b","kind":"deposit","from":null,"to":"f70e388b-ca20-44c7-88ab-4edf3f478b9c","amount":"10.00","currency":"EUR","createdAt":"2026-11-29T03:10:34.312Z"}

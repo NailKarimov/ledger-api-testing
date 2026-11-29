@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44653/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"from":"e0a6c6cd-9216-4c40-a7a9-acc63b143281","to":"761de2f5-2848-41bb-b743-942c6852e1fd","amount":"1"}
+Status: 400 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":400,"error":"idempotency_key_required","message":"Idempotency-Key header (8–100 characters) is required"}

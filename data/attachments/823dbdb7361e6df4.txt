@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44653/accounts/a7b8813c-110e-41f0-ad26-aaa95d26115c/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1"}
+Status: 201 (8 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"a67da7ca-8a99-45ee-b2c3-0152e303d5d8","kind":"deposit","from":null,"to":"a7b8813c-110e-41f0-ad26-aaa95d26115c","amount":"1.00","currency":"EUR","createdAt":"2026-11-29T03:10:33.803Z"}

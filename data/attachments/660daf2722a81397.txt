@@ -1,0 +1,7 @@
+GET http://127.0.0.1:33819/accounts/979f8264-ea70-4bd3-aea1-a6a1bfc06e18
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"979f8264-ea70-4bd3-aea1-a6a1bfc06e18","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-11-29T03:10:38.770Z"}
