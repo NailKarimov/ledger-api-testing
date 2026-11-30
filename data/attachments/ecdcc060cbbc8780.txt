@@ -1,8 +1,0 @@
-POST http://127.0.0.1:35411/accounts/7cf277e1-2abf-442e-bcbc-0032a41b70ce/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"1000000"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"7aa64f24-0792-4056-935a-9b7280007d08","kind":"deposit","from":null,"to":"7cf277e1-2abf-442e-bcbc-0032a41b70ce","amount":"1000000.00","currency":"EUR","createdAt":"2026-11-29T03:10:33.838Z"}

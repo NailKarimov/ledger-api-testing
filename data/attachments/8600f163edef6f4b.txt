@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40267/token
-Query: {}
-Headers: {"Authorization":"Basic ***","Content-Type":"application/x-www-form-urlencoded"}
-Request body: grant_type=client_credentials&scope=accounts%3Aread%3Aall
-Status: 200 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"access_token":"eyJhbGciOiJFUzI1NiIsImtpZCI6ImstOTE2OGRmNzYiLCJ0eXAiOiJhdCtqd3QifQ.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjQwMjY3Iiwic3ViIjoiY2FzaGllci1zZXJ2aWNlIiwiYXVkIjoibGVkZ2VyLWFwaSIsImNsaWVudF9pZCI6ImNhc2hpZXItc2VydmljZSIsInNjb3BlIjoiYWNjb3VudHM6cmVhZDphbGwiLCJpYXQiOjE3OTU5MjE4NDEsImV4cCI6MTc5NTkyMjc0MSwianRpIjoiNDkxZTMyOTctMjhlMi00NmJjLWJjNTYtYmQ3MzUyOTM4YjdjIn0.***","token_type":"Bearer","expires_in":900,"scope":"accounts:read:all"}

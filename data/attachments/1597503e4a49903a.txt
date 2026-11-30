@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36311/accounts/ec84204a-7141-4309-b3ba-bb6e6c7c4895/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (6 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"40743242-ae29-4a00-a194-29a3d2cc74e0","kind":"deposit","from":null,"to":"ec84204a-7141-4309-b3ba-bb6e6c7c4895","amount":"10.00","currency":"EUR","createdAt":"2026-11-29T03:10:38.290Z"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:46715/accounts/ab20b0ec-df5f-4b6c-80f3-e01c5ed7cdaa/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"8bc011c1-6aa9-4158-afd1-64e529cd6e58","kind":"deposit","from":null,"to":"ab20b0ec-df5f-4b6c-80f3-e01c5ed7cdaa","amount":"50.00","currency":"EUR","createdAt":"2026-11-30T03:12:21.602Z"}

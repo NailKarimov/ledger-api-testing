@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35037/accounts/14197bed-1676-4810-b565-aa888c211d76/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"8b89e0a9-e305-4eda-b66b-61736832597c","kind":"deposit","from":null,"to":"14197bed-1676-4810-b565-aa888c211d76","amount":"10.00","currency":"EUR","createdAt":"2026-11-30T03:12:18.293Z"}

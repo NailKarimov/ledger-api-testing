@@ -1,0 +1,8 @@
+POST http://127.0.0.1:46103/accounts/339bdd5d-458e-46cc-80ce-12cd55ad32e7/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"d2e132ce-ee74-4922-b5e9-cd4a7305ab12","kind":"deposit","from":null,"to":"339bdd5d-458e-46cc-80ce-12cd55ad32e7","amount":"70.00","currency":"EUR","createdAt":"2026-11-30T03:12:17.707Z"}
