@@ -1,8 +1,0 @@
-POST http://127.0.0.1:46103/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-e13781a2-b39f-4e7d-88f4-d8636fca5eaa","Content-Type":"application/json"}
-Request body: {"from":"b4c5e237-fcb9-4680-802c-76cc115be692","to":"72b71a5e-4005-4ad5-9907-2f4054eabb3a","amount":"10"}
-Status: 201 (87 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"90c9a3c7-8285-4a8b-b5b6-7757340ccf8a","kind":"transfer","from":"b4c5e237-fcb9-4680-802c-76cc115be692","to":"72b71a5e-4005-4ad5-9907-2f4054eabb3a","amount":"10.00","currency":"EUR","createdAt":"2026-11-30T03:12:16.771Z"}

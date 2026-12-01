@@ -1,8 +1,0 @@
-GET http://127.0.0.1:36363/accounts/75e06cc6-3643-41a9-9d42-ea6ff018712f
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 401 (3 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim iss is invalid"
-Body:
-{"status":401,"error":"invalid_token","message":"claim iss is invalid"}

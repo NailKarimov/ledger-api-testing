@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36363/accounts/aa608601-8c9c-4af5-abff-1d1572e1dc61/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"8b36db34-7f2a-44de-82a3-d7b1a5951687","kind":"deposit","from":null,"to":"aa608601-8c9c-4af5-abff-1d1572e1dc61","amount":"10.00","currency":"EUR","createdAt":"2026-11-30T03:12:21.778Z"}

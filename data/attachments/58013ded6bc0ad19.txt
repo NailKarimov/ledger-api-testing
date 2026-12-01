@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34379/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-93b7d868-5a2a-46f6-9441-d0b35cbc8371","Content-Type":"application/json"}
+Request body: {"from":"8a3f186f-f2bc-44d2-b9c2-d0d3f71e0b59","to":"8a3f186f-f2bc-44d2-b9c2-d0d3f71e0b59","amount":"1"}
+Status: 400 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":400,"error":"same_account","message":"from and to must differ"}

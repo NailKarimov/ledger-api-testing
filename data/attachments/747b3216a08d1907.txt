@@ -1,0 +1,8 @@
+POST http://127.0.0.1:32777/accounts/b11aea81-29a8-42ef-aff5-f1afcac828ef/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ceb812e5-6ade-4314-99bb-7b074bcf6091","kind":"deposit","from":null,"to":"b11aea81-29a8-42ef-aff5-f1afcac828ef","amount":"10.00","currency":"EUR","createdAt":"2026-12-01T03:14:18.715Z"}

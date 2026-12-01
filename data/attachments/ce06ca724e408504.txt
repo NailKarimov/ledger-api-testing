@@ -1,0 +1,8 @@
+POST http://127.0.0.1:39195/accounts/f643421d-2d45-496c-b1bc-e95322490558/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"b8321272-abc3-43e0-b300-b96733b6e1cf","kind":"deposit","from":null,"to":"f643421d-2d45-496c-b1bc-e95322490558","amount":"10.00","currency":"EUR","createdAt":"2026-12-01T03:14:18.606Z"}
