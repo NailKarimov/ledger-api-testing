@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38415/accounts/91f4674d-145b-4c06-8d51-fd8859ea2e60/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c750df60-8084-4348-86ea-b443e5644fae","kind":"deposit","from":null,"to":"91f4674d-145b-4c06-8d51-fd8859ea2e60","amount":"30.00","currency":"EUR","createdAt":"2026-12-02T03:14:06.796Z"}

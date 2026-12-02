@@ -1,0 +1,7 @@
+GET http://127.0.0.1:45033/accounts/eec3f157-ab11-410a-8929-0feffecf794f
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"eec3f157-ab11-410a-8929-0feffecf794f","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-02T03:14:12.285Z"}

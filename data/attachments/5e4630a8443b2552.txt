@@ -1,7 +1,0 @@
-GET http://127.0.0.1:46281/accounts/8fe0fa61-d2c6-40d0-86f6-9b8394a0dbf4
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 404 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":404,"error":"not_found","message":"account not found"}

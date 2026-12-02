@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38415/accounts/c70166e3-adfd-4040-ae4e-7c175c523687/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"271d8c97-4ecb-43da-9ce4-390b82ee3335","kind":"deposit","from":null,"to":"c70166e3-adfd-4040-ae4e-7c175c523687","amount":"50.00","currency":"EUR","createdAt":"2026-12-02T03:14:07.471Z"}

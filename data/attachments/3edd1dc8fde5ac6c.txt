@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40355/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-b929c0fc-334f-4c24-84de-4113fc72f1d2","Content-Type":"application/json"}
+Request body: {"from":"c4e78b83-bf1b-4c99-a234-a197ae89859e","to":"fc368a76-7bf2-44c3-a0b0-89bdc56bd29d","amount":"7"}
+Status: 422 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":422,"error":"idempotency_key_reused","message":"Idempotency-Key was already used with a different request"}

@@ -1,7 +1,0 @@
-GET http://127.0.0.1:32777/accounts/1dd802d4-e09a-4869-a630-f40ab560d8f1
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"1dd802d4-e09a-4869-a630-f40ab560d8f1","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-01T03:14:18.429Z"}

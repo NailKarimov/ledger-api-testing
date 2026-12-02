@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40355/accounts/898f8e02-d6fe-472a-b324-3f624a0b5443/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"220d0c77-3587-457f-8eb5-e55258733e13","kind":"deposit","from":null,"to":"898f8e02-d6fe-472a-b324-3f624a0b5443","amount":"10.00","currency":"EUR","createdAt":"2026-12-02T03:14:11.920Z"}
