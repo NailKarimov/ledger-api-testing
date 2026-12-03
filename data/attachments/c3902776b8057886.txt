@@ -1,7 +1,0 @@
-GET http://127.0.0.1:43637/accounts/b02c8537-7c73-4275-99f6-a86ec2af8670/transactions
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 404 (6 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":404,"error":"not_found","message":"account not found"}

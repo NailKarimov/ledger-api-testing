@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40355/accounts/fc2ea7ce-aa99-4355-991d-295914da4ba9/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"2a02da55-14c3-4dac-8670-7e7927c888bd","kind":"deposit","from":null,"to":"fc2ea7ce-aa99-4355-991d-295914da4ba9","amount":"10.00","currency":"EUR","createdAt":"2026-12-02T03:14:11.979Z"}

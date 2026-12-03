@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40355/accounts/f960a9e9-591e-4185-b305-0c7548fe775c/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"8d7281e0-512c-4d06-a221-a1973cfc9629","kind":"deposit","from":null,"to":"f960a9e9-591e-4185-b305-0c7548fe775c","amount":"10.00","currency":"EUR","createdAt":"2026-12-02T03:14:12.194Z"}

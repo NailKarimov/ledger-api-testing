@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36027/accounts/36cf2534-bafa-4e22-b609-42ee3f5909de/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"eacee199-4156-40be-a715-2c60f4890a72","kind":"deposit","from":null,"to":"36cf2534-bafa-4e22-b609-42ee3f5909de","amount":"30.00","currency":"EUR","createdAt":"2026-12-03T03:14:08.405Z"}

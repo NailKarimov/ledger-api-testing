@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38649/accounts/b6807a67-8240-4acb-ab84-e62a95243970/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (9 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"0a6adc19-71a9-49c9-b4fc-6e5f3834deb4","kind":"deposit","from":null,"to":"b6807a67-8240-4acb-ab84-e62a95243970","amount":"70.00","currency":"EUR","createdAt":"2026-12-03T03:14:08.315Z"}
