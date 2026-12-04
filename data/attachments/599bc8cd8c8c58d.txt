@@ -1,7 +1,0 @@
-GET http://127.0.0.1:36027/accounts/07d9ed5f-3162-47e9-98ec-041075ad5b72/transactions
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-[{"id":"29a4f954-bc27-4783-acca-4b167c67e6a6","kind":"deposit","from":null,"to":"07d9ed5f-3162-47e9-98ec-041075ad5b72","amount":"50.00","currency":"EUR","createdAt":"2026-12-03T03:14:09.203Z","entry":"50.00"},{"id":"2549554d-b48a-4917-8133-f0cb078d3fbe","kind":"transfer","from":"07d9ed5f-3162-47e9-98ec-041075ad5b72","to":"6cce3044-92e7-457d-802b-4658370397ac","amount":"20.00","currency":"EUR","createdAt":"2026-12-03T03:14:09.212Z","entry":"-20.00"}]

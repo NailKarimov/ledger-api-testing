@@ -1,7 +1,0 @@
-GET http://127.0.0.1:38649/accounts/fcdbc649-5681-4712-bbde-5da93b27736d
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (14 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"fcdbc649-5681-4712-bbde-5da93b27736d","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-03T03:14:07.851Z"}

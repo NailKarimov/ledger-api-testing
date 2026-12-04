@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36027/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-b0ad2db2-89e4-4da4-8037-90fd9489c98c","Content-Type":"application/json"}
-Request body: {"from":"ce6f9c21-144a-4a59-af0b-2400ef4bf732","to":"b4cd4787-5bd5-47e1-b365-cdf0dda87c41","amount":"99"}
-Status: 422 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":422,"error":"idempotency_key_reused","message":"Idempotency-Key was already used with a different request"}

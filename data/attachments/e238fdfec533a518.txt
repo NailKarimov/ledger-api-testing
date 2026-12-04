@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41655/accounts/7a1638ac-88ae-4add-b493-21320cd21332/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"25.00"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"cf6a103c-7430-4953-8ba2-204dee8e14cd","kind":"deposit","from":null,"to":"7a1638ac-88ae-4add-b493-21320cd21332","amount":"25.00","currency":"EUR","createdAt":"2026-12-04T03:11:47.379Z"}

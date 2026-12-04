@@ -1,8 +1,0 @@
-POST http://127.0.0.1:38649/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-703f1471-a615-4c5e-8f51-14751beb36ee","Content-Type":"application/json"}
-Request body: {"from":"8502bea1-474a-431b-b8cc-833ffcd6c67b","to":"2bf67ad4-833d-4dc9-9b9b-95d161f5a6b8","amount":"1"}
-Status: 409 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":409,"error":"currency_mismatch","message":"cannot transfer EUR to a USD account"}

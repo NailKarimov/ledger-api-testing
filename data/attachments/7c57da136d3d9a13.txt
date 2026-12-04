@@ -1,8 +1,0 @@
-POST http://127.0.0.1:38649/accounts/f4d3c19e-f98c-4730-bbb2-d970b3026c0f/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"0.00"}
-Status: 400 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":400,"error":"invalid_amount","message":"amount must be between 0.01 and 1000000"}

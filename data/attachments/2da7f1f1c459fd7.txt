@@ -1,0 +1,8 @@
+GET http://127.0.0.1:46863/accounts/d76ea6a8-bd1e-4002-8a0d-74b27cbabf93
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 401 (2 ms)
+Content-Type: application/json; charset=utf-8
+WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim aud is invalid"
+Body:
+{"status":401,"error":"invalid_token","message":"claim aud is invalid"}
