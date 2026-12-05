@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43259/accounts/bd78c688-94a2-4c14-bea6-d14c34544aba/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (8 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"d1698c25-ff98-475e-8715-ca6fdf8cbfb9","kind":"deposit","from":null,"to":"bd78c688-94a2-4c14-bea6-d14c34544aba","amount":"70.00","currency":"EUR","createdAt":"2026-12-05T03:09:53.911Z"}

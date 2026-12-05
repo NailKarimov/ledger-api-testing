@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44437/accounts/1408fc01-dcad-4cab-9c2f-489fa951ccb9/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"23120bbf-0eef-4d17-9a84-095a4f1fa2d1","kind":"deposit","from":null,"to":"1408fc01-dcad-4cab-9c2f-489fa951ccb9","amount":"30.00","currency":"EUR","createdAt":"2026-12-05T03:09:53.958Z"}

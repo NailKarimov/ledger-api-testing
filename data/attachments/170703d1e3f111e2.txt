@@ -1,0 +1,7 @@
+GET http://127.0.0.1:44103/accounts/fad5a121-7df8-49b0-80ae-2d5066903b3a
+Query: {}
+Headers: {"Authorization":"bearer ***"}
+Status: 200 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"fad5a121-7df8-49b0-80ae-2d5066903b3a","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-05T03:09:58.671Z"}

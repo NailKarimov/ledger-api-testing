@@ -1,0 +1,6 @@
+GET http://127.0.0.1:38381/authorize?response_type=code&client_id=ledger-web&redirect_uri=http%3A%2F%2F127.0.0.1%3A5173%2Fcallback&scope=accounts%3Aread&state=16446486510e2410&code_challenge=n3qT04m6IYisb_WY8vcUB3HrZgoARaqfGacoEgUp1-o&code_challenge_method=S256&login_hint=alice
+Query: {"response_type":"code","client_id":"ledger-web","redirect_uri":"http://127.0.0.1:5173/callback","scope":"accounts:read","state":"16446486510e2410","code_challenge":"n3qT04m6IYisb_WY8vcUB3HrZgoARaqfGacoEgUp1-o","code_challenge_method":"S256","login_hint":"alice"}
+Status: 302 (4 ms)
+Content-Type: 
+Location: http://127.0.0.1:5173/callback?code=***&state=16446486510e2410&iss=http%3A%2F%2F127.0.0.1%3A38381
+Body:

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44437/accounts/4cb6081d-fd70-4357-bfe0-dc1304699dad/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (9 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"7d20206b-f291-4637-9588-5517eddd8f77","kind":"deposit","from":null,"to":"4cb6081d-fd70-4357-bfe0-dc1304699dad","amount":"100.00","currency":"EUR","createdAt":"2026-12-05T03:09:53.494Z"}

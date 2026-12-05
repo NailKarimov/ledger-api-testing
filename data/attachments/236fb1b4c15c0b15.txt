@@ -1,8 +1,0 @@
-POST http://127.0.0.1:46863/accounts/f550d1ee-9c71-4d68-84ce-66dcaef47c6c/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (7 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"4795bb27-cb74-449d-8bd4-cd00cc9d521a","kind":"deposit","from":null,"to":"f550d1ee-9c71-4d68-84ce-66dcaef47c6c","amount":"10.00","currency":"EUR","createdAt":"2026-12-04T03:11:52.259Z"}

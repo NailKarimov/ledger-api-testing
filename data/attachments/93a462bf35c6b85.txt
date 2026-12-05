@@ -1,7 +1,0 @@
-GET http://127.0.0.1:33331/accounts/dee07bba-ecec-497b-b1cb-5b2b9ed1ecdf
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (9 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"dee07bba-ecec-497b-b1cb-5b2b9ed1ecdf","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-04T03:11:51.844Z"}

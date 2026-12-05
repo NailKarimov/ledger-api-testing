@@ -1,7 +1,0 @@
-GET http://127.0.0.1:41655/accounts/6621361f-64f4-4335-be10-794713887d46
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (8 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"6621361f-64f4-4335-be10-794713887d46","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-04T03:11:45.370Z"}

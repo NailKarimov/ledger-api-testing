@@ -1,0 +1,9 @@
+POST http://127.0.0.1:45021/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
+Request body: {"from":"ae59c93e-81fa-41fc-9fcf-853f9ec7d204","to":"ec25d4b8-e052-4125-902c-696a80bad2d6","amount":"1"}
+Status: 401 (2 ms)
+Content-Type: application/json; charset=utf-8
+WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim typ is invalid"
+Body:
+{"status":401,"error":"invalid_token","message":"claim typ is invalid"}
