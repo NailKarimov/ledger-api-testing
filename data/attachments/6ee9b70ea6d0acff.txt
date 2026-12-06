@@ -1,9 +1,0 @@
-POST http://127.0.0.1:44103/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
-Request body: {"from":"2593b82a-2ee3-4407-b8d0-d733ef0d4d6c","to":"ada08342-cce1-4efd-b7a9-b28e137348b5","amount":"1"}
-Status: 401 (2 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim client_id is invalid"
-Body:
-{"status":401,"error":"invalid_token","message":"claim client_id is invalid"}

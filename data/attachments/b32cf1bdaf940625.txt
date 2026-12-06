@@ -1,7 +1,0 @@
-GET http://127.0.0.1:43627/accounts/b34eed70-bdc4-4f0f-a0a5-84f542e2c472
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"b34eed70-bdc4-4f0f-a0a5-84f542e2c472","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-05T03:09:58.801Z"}

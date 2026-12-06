@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40637/accounts/a898ed95-9ada-41ce-8952-3fc5270520b9/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"141d749b-e03a-45a0-bdcc-cfbf8bb34b71","kind":"deposit","from":null,"to":"a898ed95-9ada-41ce-8952-3fc5270520b9","amount":"1.00","currency":"EUR","createdAt":"2026-12-06T03:10:59.779Z"}

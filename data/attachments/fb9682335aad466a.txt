@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43641/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-ce0eef8b-6e64-46b3-bc42-c3e78d590219","Content-Type":"application/json"}
+Request body: {"from":"968e1cb4-f3cb-450e-ad25-324cd99e1922","to":"39f7febe-b5b5-4d4a-b375-53d2be78f11a","amount":"0.01"}
+Status: 201 (11 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"56017a42-319d-4a3c-9871-5891ad287ccd","kind":"transfer","from":"968e1cb4-f3cb-450e-ad25-324cd99e1922","to":"39f7febe-b5b5-4d4a-b375-53d2be78f11a","amount":"0.01","currency":"EUR","createdAt":"2026-12-06T03:10:59.246Z"}
