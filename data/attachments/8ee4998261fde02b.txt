@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38427/accounts/e62f3405-fad2-450d-9381-de2d8950b9cb/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"6f214ccd-5443-479e-9b0e-09f3ebcc95db","kind":"deposit","from":null,"to":"e62f3405-fad2-450d-9381-de2d8950b9cb","amount":"70.00","currency":"EUR","createdAt":"2026-12-07T03:12:39.358Z"}

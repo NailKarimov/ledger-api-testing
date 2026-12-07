@@ -1,8 +1,0 @@
-POST http://127.0.0.1:35041/accounts/ab62defc-cdc7-4b7d-8133-3df9fa7d0386/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"50"}
-Status: 201 (6 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"5dde2b1c-92b3-4deb-95fb-82c0ecda39d7","kind":"deposit","from":null,"to":"ab62defc-cdc7-4b7d-8133-3df9fa7d0386","amount":"50.00","currency":"EUR","createdAt":"2026-12-06T03:11:05.168Z"}

@@ -1,8 +1,0 @@
-GET http://127.0.0.1:40189/accounts/0b20abb4-0e16-40b8-b78f-286a4b5201ec
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 401 (1 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="unknown signing key"
-Body:
-{"status":401,"error":"invalid_token","message":"unknown signing key"}

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40189/accounts
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"owner":"Alice","currency":"EUR"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"0b20abb4-0e16-40b8-b78f-286a4b5201ec","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-06T03:11:05.529Z"}

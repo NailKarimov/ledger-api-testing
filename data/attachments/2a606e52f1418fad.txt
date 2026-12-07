@@ -1,0 +1,7 @@
+GET http://127.0.0.1:44313/accounts/c2ba99b8-be1c-41d1-aaab-e666b7836b67/transactions
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (9 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+[{"id":"31d2ecef-b6b0-4fcf-a448-8d15b35ffbff","kind":"deposit","from":null,"to":"c2ba99b8-be1c-41d1-aaab-e666b7836b67","amount":"50.00","currency":"EUR","createdAt":"2026-12-07T03:12:40.014Z","entry":"50.00"},{"id":"48f5be97-bbda-4e40-8865-5eaeb76616d9","kind":"transfer","from":"c2ba99b8-be1c-41d1-aaab-e666b7836b67","to":"21833dcd-6002-42a0-8df1-e781e3705962","amount":"20.00","currency":"EUR","createdAt":"2026-12-07T03:12:40.024Z","entry":"-20.00"}]

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:35041/accounts/afe99013-35c1-4006-a615-6250cc0f3eb1/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"2a8e16ec-6f07-48c6-af4a-6d2424fa2d67","kind":"deposit","from":null,"to":"afe99013-35c1-4006-a615-6250cc0f3eb1","amount":"10.00","currency":"EUR","createdAt":"2026-12-06T03:11:05.475Z"}

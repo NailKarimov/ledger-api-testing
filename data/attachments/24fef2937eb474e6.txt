@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44313/accounts/588b8bbd-3418-4007-8707-5ad5d6dd6d76/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"cb70751d-073a-4ea3-a6b4-962391a55aab","kind":"deposit","from":null,"to":"588b8bbd-3418-4007-8707-5ad5d6dd6d76","amount":"10.00","currency":"EUR","createdAt":"2026-12-07T03:12:39.787Z"}
