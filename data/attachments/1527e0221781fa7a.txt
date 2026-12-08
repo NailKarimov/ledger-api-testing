@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41087/accounts/356c4851-c548-48cc-a3f0-550b3f7caf26/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"82eb47c7-dc91-4abc-98ba-038cfedf0eb3","kind":"deposit","from":null,"to":"356c4851-c548-48cc-a3f0-550b3f7caf26","amount":"100.00","currency":"EUR","createdAt":"2026-12-08T03:10:40.965Z"}

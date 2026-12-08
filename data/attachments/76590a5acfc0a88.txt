@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41087/accounts
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"owner":"Alice","currency":"EUR"}
+Status: 201 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"709a0721-27cc-4e90-bbd2-39a976e494c0","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-08T03:10:41.894Z"}

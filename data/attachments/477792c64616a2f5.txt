@@ -1,0 +1,7 @@
+GET http://127.0.0.1:44601/accounts/770a8075-90ad-48d0-a2e3-4dafe795ca64
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"770a8075-90ad-48d0-a2e3-4dafe795ca64","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-08T03:10:44.816Z"}

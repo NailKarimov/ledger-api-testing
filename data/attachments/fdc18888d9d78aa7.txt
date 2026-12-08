@@ -1,0 +1,8 @@
+POST http://127.0.0.1:46547/accounts/652dde90-1705-4352-b0a2-80850254ee84/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"8f68cb08-5083-49d9-86f2-50c9780add08","kind":"deposit","from":null,"to":"652dde90-1705-4352-b0a2-80850254ee84","amount":"10.00","currency":"EUR","createdAt":"2026-12-08T03:10:44.645Z"}

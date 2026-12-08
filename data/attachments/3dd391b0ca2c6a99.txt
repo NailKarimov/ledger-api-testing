@@ -1,0 +1,8 @@
+POST http://127.0.0.1:45435/accounts/20322a08-a140-4d3c-acdc-3ae5c9a2397c/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"06dfe286-5adc-4166-8b5b-017e6626ad59","kind":"deposit","from":null,"to":"20322a08-a140-4d3c-acdc-3ae5c9a2397c","amount":"1.00","currency":"EUR","createdAt":"2026-12-08T03:10:41.563Z"}

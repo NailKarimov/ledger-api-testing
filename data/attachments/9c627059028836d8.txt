@@ -1,7 +1,0 @@
-GET http://127.0.0.1:38427/accounts/f96b0f8a-0917-4e40-ab6b-c8821fb4ef09
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (12 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"f96b0f8a-0917-4e40-ab6b-c8821fb4ef09","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-07T03:12:38.718Z"}

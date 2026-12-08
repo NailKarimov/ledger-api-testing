@@ -1,0 +1,8 @@
+POST http://127.0.0.1:33489/accounts/34d71fab-1fab-4f79-bce0-9f838a77a8b1/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"20"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"435407e4-3304-478b-ad28-07e4d431e75d","kind":"deposit","from":null,"to":"34d71fab-1fab-4f79-bce0-9f838a77a8b1","amount":"20.00","currency":"EUR","createdAt":"2026-12-08T03:10:44.326Z"}

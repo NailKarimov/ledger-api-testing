@@ -1,7 +1,0 @@
-GET http://127.0.0.1:41155/accounts/ee1972d6-36be-43e0-bb67-91fcac2a6f80
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"ee1972d6-36be-43e0-bb67-91fcac2a6f80","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-07T03:12:45.066Z"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:46547/accounts/a8f21408-ac6f-47a4-827e-c72b997af255/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"21e83389-a7ee-4711-b592-098f703285a8","kind":"deposit","from":null,"to":"a8f21408-ac6f-47a4-827e-c72b997af255","amount":"10.00","currency":"EUR","createdAt":"2026-12-08T03:10:44.552Z"}
