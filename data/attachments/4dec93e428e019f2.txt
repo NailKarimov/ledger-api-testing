@@ -1,0 +1,7 @@
+GET http://127.0.0.1:32925/accounts/eaec2cce-43f5-442a-bddb-e0c8a5dfb903
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"eaec2cce-43f5-442a-bddb-e0c8a5dfb903","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-09T03:13:07.083Z"}

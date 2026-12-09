@@ -1,7 +1,0 @@
-GET http://127.0.0.1:46547/accounts/f9963cdc-eb56-4b91-97ce-141fe532a906
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"f9963cdc-eb56-4b91-97ce-141fe532a906","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-08T03:10:44.398Z"}

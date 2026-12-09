@@ -1,8 +1,0 @@
-POST http://127.0.0.1:45435/accounts/264bbb51-e900-4fab-b0de-6a1a68d59fd7/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"100"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"ddea37cd-11e0-4e3a-812a-705398104f73","kind":"deposit","from":null,"to":"264bbb51-e900-4fab-b0de-6a1a68d59fd7","amount":"100.00","currency":"EUR","createdAt":"2026-12-08T03:10:41.788Z"}

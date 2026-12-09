@@ -1,8 +1,0 @@
-POST http://127.0.0.1:45435/accounts/222fa8c1-aa90-468c-a4a2-3ef4afe44417/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"6634eb22-fcbc-4599-90aa-cf57167f1ff1","kind":"deposit","from":null,"to":"222fa8c1-aa90-468c-a4a2-3ef4afe44417","amount":"10.00","currency":"EUR","createdAt":"2026-12-08T03:10:41.761Z"}

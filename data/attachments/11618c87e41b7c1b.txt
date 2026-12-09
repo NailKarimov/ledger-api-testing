@@ -1,0 +1,8 @@
+POST http://127.0.0.1:32925/accounts/eaec2cce-43f5-442a-bddb-e0c8a5dfb903/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"1bf6503b-1229-4259-8354-db85735e226f","kind":"deposit","from":null,"to":"eaec2cce-43f5-442a-bddb-e0c8a5dfb903","amount":"10.00","currency":"EUR","createdAt":"2026-12-09T03:13:07.087Z"}
