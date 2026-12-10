@@ -1,0 +1,7 @@
+GET http://127.0.0.1:33973/accounts/baea51a3-d95c-4ea8-8896-afb05f727368
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"baea51a3-d95c-4ea8-8896-afb05f727368","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-10T03:13:10.343Z"}

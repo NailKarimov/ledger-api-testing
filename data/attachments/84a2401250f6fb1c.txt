@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34929/accounts/bd5fcd31-1cd8-4eaa-ae6f-71f10c172d8f/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (11 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"35c836ef-8132-44e6-b987-bf951d0bb73c","kind":"deposit","from":null,"to":"bd5fcd31-1cd8-4eaa-ae6f-71f10c172d8f","amount":"30.00","currency":"EUR","createdAt":"2026-12-10T03:13:04.314Z"}

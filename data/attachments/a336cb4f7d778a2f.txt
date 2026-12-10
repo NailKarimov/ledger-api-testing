@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41411/accounts/cfbd0649-31b2-483b-aed6-d411a7225cfd/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"0.01"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"51cf44c7-3fd7-4ecb-9023-1dbfbaf67dc6","kind":"deposit","from":null,"to":"cfbd0649-31b2-483b-aed6-d411a7225cfd","amount":"0.01","currency":"EUR","createdAt":"2026-12-10T03:13:04.417Z"}

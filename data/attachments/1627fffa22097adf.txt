@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34929/accounts
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"owner":"Inv A","currency":"EUR"}
+Status: 201 (8 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"7ddbd797-f015-4623-8c23-dd93b1e174c9","owner":"Inv A","currency":"EUR","balance":"0.00","createdAt":"2026-12-10T03:13:03.819Z"}

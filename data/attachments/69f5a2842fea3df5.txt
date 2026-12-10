@@ -1,8 +1,0 @@
-POST http://127.0.0.1:37227/accounts/ab447f13-787a-4ada-9205-eace373f224c/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"30"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"8faea81e-3b7f-46f3-9eb6-d9e13a096628","kind":"deposit","from":null,"to":"ab447f13-787a-4ada-9205-eace373f224c","amount":"30.00","currency":"EUR","createdAt":"2026-12-09T03:13:01.846Z"}

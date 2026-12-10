@@ -1,0 +1,7 @@
+GET http://127.0.0.1:36449/accounts/652e42b9-0d1a-4e97-82df-8c66651f5f15
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"652e42b9-0d1a-4e97-82df-8c66651f5f15","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-10T03:13:09.714Z"}

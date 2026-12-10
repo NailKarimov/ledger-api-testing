@@ -1,8 +1,0 @@
-POST http://127.0.0.1:37227/accounts/c7cf27b1-925a-4b9c-8077-4f356e215ca1/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"999999.99"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"594abc16-57f8-4027-bfcd-2ade25831579","kind":"deposit","from":null,"to":"c7cf27b1-925a-4b9c-8077-4f356e215ca1","amount":"999999.99","currency":"EUR","createdAt":"2026-12-09T03:13:01.967Z"}

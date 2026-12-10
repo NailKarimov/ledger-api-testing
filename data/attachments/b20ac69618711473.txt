@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36801/accounts/9f047227-fef5-4e8a-b07c-66c779fc5f57/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"1000000"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"2c62134e-e0ff-4243-b12e-9a9bc0315b49","kind":"deposit","from":null,"to":"9f047227-fef5-4e8a-b07c-66c779fc5f57","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-09T03:13:01.983Z"}

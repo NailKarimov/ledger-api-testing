@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34929/accounts/4a385fa0-912f-4f61-9550-0467f8a6d1bc/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":""}
+Status: 400 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":400,"error":"invalid_amount","message":"amount must be a decimal string with at most 2 places, e.g. \"10.50\""}

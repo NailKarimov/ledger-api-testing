@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34459/accounts/aefeebac-6c86-4b91-a709-9cfd96f54e3e/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"5b4965eb-f569-4c79-a438-3c4d617f4f7c","kind":"deposit","from":null,"to":"aefeebac-6c86-4b91-a709-9cfd96f54e3e","amount":"10.00","currency":"EUR","createdAt":"2026-12-10T03:13:09.986Z"}
