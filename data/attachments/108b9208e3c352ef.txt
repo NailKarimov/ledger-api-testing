@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43645/accounts/c2955ccd-f52f-46ef-afcf-66341876469e/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"8e337f4e-b109-4590-a588-025df36ebd51","kind":"deposit","from":null,"to":"c2955ccd-f52f-46ef-afcf-66341876469e","amount":"50.00","currency":"EUR","createdAt":"2026-12-11T03:13:50.018Z"}

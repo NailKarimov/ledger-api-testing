@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36449/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-02b457d0-d37a-47ab-8341-a18b8f28a864","Content-Type":"application/json"}
-Request body: {"from":"367f9f40-8b13-42b6-b8b9-3264db1c92c9","to":"a0041783-be92-4c23-a40c-ecc3a80094f7","amount":"50"}
-Status: 404 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":404,"error":"not_found","message":"account not found"}

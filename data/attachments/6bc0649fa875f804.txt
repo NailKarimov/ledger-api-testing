@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36329/accounts/c18c94af-c042-4ded-afab-deab34ea3583/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"29f02f06-adac-450a-a673-d07b5f06e2fc","kind":"deposit","from":null,"to":"c18c94af-c042-4ded-afab-deab34ea3583","amount":"30.00","currency":"EUR","createdAt":"2026-12-11T03:13:47.178Z"}

@@ -1,0 +1,7 @@
+GET http://127.0.0.1:43391/accounts/adf1946a-2032-4a86-8a5d-7496f7f9c92b
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"adf1946a-2032-4a86-8a5d-7496f7f9c92b","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-11T03:13:50.608Z"}

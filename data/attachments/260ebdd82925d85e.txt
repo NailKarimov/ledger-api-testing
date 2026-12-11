@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36449/accounts/ffd2334c-5b43-404a-bd35-fcb952a1748b/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (8 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"31bed866-b8a8-4f9b-a95f-3104baabf53c","kind":"deposit","from":null,"to":"ffd2334c-5b43-404a-bd35-fcb952a1748b","amount":"10.00","currency":"EUR","createdAt":"2026-12-10T03:13:09.967Z"}

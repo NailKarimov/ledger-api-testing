@@ -1,8 +1,0 @@
-POST http://127.0.0.1:34929/accounts/02b3d349-0650-496f-aec7-b200beccb199/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"30"}
-Status: 201 (11 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"8bffa594-7ae7-48bb-b5a9-52db11b4f267","kind":"deposit","from":null,"to":"02b3d349-0650-496f-aec7-b200beccb199","amount":"30.00","currency":"EUR","createdAt":"2026-12-10T03:13:03.860Z"}

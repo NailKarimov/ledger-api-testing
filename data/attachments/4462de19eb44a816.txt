@@ -1,8 +1,0 @@
-POST http://127.0.0.1:41411/accounts/b3d5be54-6661-4bb6-a54a-c257b883972b/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 404 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":404,"error":"not_found","message":"account not found"}

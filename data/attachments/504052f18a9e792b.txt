@@ -1,0 +1,7 @@
+GET http://127.0.0.1:43645/accounts/ebdb1c65-68a6-46c1-9b61-d4595d514691
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ebdb1c65-68a6-46c1-9b61-d4595d514691","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-11T03:13:50.508Z"}
