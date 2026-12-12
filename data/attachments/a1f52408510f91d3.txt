@@ -1,0 +1,8 @@
+POST http://127.0.0.1:37993/accounts/a23dccaf-5b71-4e42-a18a-263f32da668b/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"bbadec7a-90f3-4b44-8a4d-2823b7dd261e","kind":"deposit","from":null,"to":"a23dccaf-5b71-4e42-a18a-263f32da668b","amount":"10.00","currency":"EUR","createdAt":"2026-12-12T03:12:09.537Z"}

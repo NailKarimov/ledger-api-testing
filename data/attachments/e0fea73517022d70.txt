@@ -1,0 +1,9 @@
+POST http://127.0.0.1:39099/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
+Request body: {"from":"4b2d5db9-a0cf-4475-8440-751ccbfb149b","to":"b538dfaa-f465-4ada-8f30-3f190f8057e5","amount":"1"}
+Status: 401 (1 ms)
+Content-Type: application/json; charset=utf-8
+WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim iss is invalid"
+Body:
+{"status":401,"error":"invalid_token","message":"claim iss is invalid"}

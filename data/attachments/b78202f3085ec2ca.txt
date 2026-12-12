@@ -1,0 +1,8 @@
+POST http://127.0.0.1:37993/accounts/b367828a-7511-4457-94bb-1b24a3225874/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"8f41b08c-638f-434d-bbbf-0189bcf45b0c","kind":"deposit","from":null,"to":"b367828a-7511-4457-94bb-1b24a3225874","amount":"50.00","currency":"EUR","createdAt":"2026-12-12T03:12:09.199Z"}

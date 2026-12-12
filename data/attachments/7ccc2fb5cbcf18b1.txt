@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36413/accounts/ac79a171-0d47-4625-aaaf-0356f20ba89e/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100.50"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"578a2e9d-acac-4198-a63d-498922fe2501","kind":"deposit","from":null,"to":"ac79a171-0d47-4625-aaaf-0356f20ba89e","amount":"100.50","currency":"EUR","createdAt":"2026-12-12T03:12:04.880Z"}

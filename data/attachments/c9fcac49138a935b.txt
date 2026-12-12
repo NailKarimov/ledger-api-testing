@@ -1,0 +1,9 @@
+POST http://127.0.0.1:39099/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
+Request body: {"from":"7ebbce59-2929-48f9-8f5f-52e4e099afa1","to":"25babb05-7d96-429d-a783-2886e0ef6c74","amount":"1"}
+Status: 401 (1 ms)
+Content-Type: application/json; charset=utf-8
+WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="unknown signing key"
+Body:
+{"status":401,"error":"invalid_token","message":"unknown signing key"}
