@@ -1,0 +1,7 @@
+GET http://127.0.0.1:39489/accounts/acf893c3-4faf-40e2-b749-eab3e2e03011/transactions
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (9 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+[{"id":"064b2c62-ac72-47fb-b255-2ca52c97d00e","kind":"deposit","from":null,"to":"acf893c3-4faf-40e2-b749-eab3e2e03011","amount":"50.00","currency":"EUR","createdAt":"2026-12-13T03:12:12.856Z","entry":"50.00"},{"id":"3fc73b94-30f3-48d2-be31-346450aab79f","kind":"transfer","from":"acf893c3-4faf-40e2-b749-eab3e2e03011","to":"76b68258-46aa-4741-80b6-8289e5a4bfbb","amount":"20.00","currency":"EUR","createdAt":"2026-12-13T03:12:12.866Z","entry":"-20.00"}]

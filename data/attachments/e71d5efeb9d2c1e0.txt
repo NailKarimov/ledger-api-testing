@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35979/accounts/fa7db77b-b876-4ea9-833f-0f05af2e275f/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1000000"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"5715a73a-6617-4400-94db-9cfffee19531","kind":"deposit","from":null,"to":"fa7db77b-b876-4ea9-833f-0f05af2e275f","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-13T03:12:12.454Z"}
