@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36551/accounts/b8021ebb-9824-44f5-b56e-0d1847594762/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"83b226de-86a0-4d62-ab04-59cebcaaf94c","kind":"deposit","from":null,"to":"b8021ebb-9824-44f5-b56e-0d1847594762","amount":"100.00","currency":"EUR","createdAt":"2026-12-14T03:14:30.939Z"}

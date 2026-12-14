@@ -1,0 +1,7 @@
+GET http://127.0.0.1:45783/accounts/b6f97079-f48f-425c-bedb-54d9c913a3c9
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"b6f97079-f48f-425c-bedb-54d9c913a3c9","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-14T03:14:35.843Z"}

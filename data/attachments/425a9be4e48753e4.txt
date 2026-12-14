@@ -1,0 +1,8 @@
+POST http://127.0.0.1:45783/accounts/ca90fe93-62ae-450f-bc92-fa9a302e6af5/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (8 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"e1fc03a2-acfe-4788-bc0d-0eff99fbef52","kind":"deposit","from":null,"to":"ca90fe93-62ae-450f-bc92-fa9a302e6af5","amount":"10.00","currency":"EUR","createdAt":"2026-12-14T03:14:36.265Z"}

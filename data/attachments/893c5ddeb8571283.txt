@@ -1,0 +1,8 @@
+POST http://127.0.0.1:37823/accounts/fbed1014-e3c6-4b8d-89d0-63170da4effd/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (8 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c8d544d1-0b5b-466a-9a49-d28e788e1c9d","kind":"deposit","from":null,"to":"fbed1014-e3c6-4b8d-89d0-63170da4effd","amount":"10.00","currency":"EUR","createdAt":"2026-12-14T03:14:36.047Z"}

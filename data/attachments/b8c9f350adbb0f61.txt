@@ -1,0 +1,8 @@
+POST http://127.0.0.1:45783/accounts/29758cb0-4997-476b-bcf0-c2b680f5b971/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"17f3efa4-cdc5-4a93-8990-68ebeeb09c58","kind":"deposit","from":null,"to":"29758cb0-4997-476b-bcf0-c2b680f5b971","amount":"10.00","currency":"EUR","createdAt":"2026-12-14T03:14:35.987Z"}

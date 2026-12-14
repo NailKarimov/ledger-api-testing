@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36551/accounts/e58c7f2c-cfe4-4748-aaca-f364028999d3/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"20a0513b-475c-4ebe-938a-c3426af98023","kind":"deposit","from":null,"to":"e58c7f2c-cfe4-4748-aaca-f364028999d3","amount":"100.00","currency":"EUR","createdAt":"2026-12-14T03:14:31.065Z"}
