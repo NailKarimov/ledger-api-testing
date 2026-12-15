@@ -1,0 +1,8 @@
+POST http://127.0.0.1:46221/accounts/59176d21-6bb8-4c60-9219-c377107fa185/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (16 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"6d0c3395-9f57-4364-8d5e-e8f328eda7bf","kind":"deposit","from":null,"to":"59176d21-6bb8-4c60-9219-c377107fa185","amount":"100.00","currency":"EUR","createdAt":"2026-12-15T03:12:39.866Z"}

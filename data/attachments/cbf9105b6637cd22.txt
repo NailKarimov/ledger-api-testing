@@ -1,6 +1,0 @@
-GET http://127.0.0.1:38429/.well-known/jwks.json
-Query: {}
-Status: 200 (2 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"keys":[{"kty":"EC","x":"NsFTAzJPm6xzTZQhEiU4B97Wc3ljty8ba1C4ruGi5TQ","y":"YX3eKGGS7b2AyJkr6dgqYVl5VGtu_5NI-q5Zz2q7nHI","crv":"P-256","kid":"k-07b37354","alg":"ES256","use":"sig"}]}

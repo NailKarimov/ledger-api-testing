@@ -1,0 +1,8 @@
+POST http://127.0.0.1:42115/accounts/bea9bddf-6373-4761-ae93-3af5b4506eb5/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (17 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c63df237-f560-4de3-8633-e8064051cad5","kind":"deposit","from":null,"to":"bea9bddf-6373-4761-ae93-3af5b4506eb5","amount":"70.00","currency":"EUR","createdAt":"2026-12-15T03:12:40.109Z"}
