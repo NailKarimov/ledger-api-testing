@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35205/accounts/ae708f17-f519-40fa-b550-339a740e8a59/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"5b42c8a7-0ca7-4595-8997-385c74476845","kind":"deposit","from":null,"to":"ae708f17-f519-40fa-b550-339a740e8a59","amount":"30.00","currency":"EUR","createdAt":"2026-12-16T03:09:49.891Z"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40237/accounts/bab7fffb-3369-4fd9-8148-41e14101ce55/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c2439ec1-0492-4aaf-920a-ad1d60d6ea78","kind":"deposit","from":null,"to":"bab7fffb-3369-4fd9-8148-41e14101ce55","amount":"10.00","currency":"EUR","createdAt":"2026-12-16T03:09:55.782Z"}

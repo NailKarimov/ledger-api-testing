@@ -1,7 +1,0 @@
-GET http://127.0.0.1:37785/accounts/624a5fd3-4fec-4a7b-8223-978e87dde75d
-Query: {}
-Status: 401 (3 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api"
-Body:
-{"status":401,"error":"unauthorized","message":"a Bearer token is required"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35205/accounts/ceb82b19-c04e-4337-8d7f-99d4632ce9b9/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"f3e117a0-4389-470a-8cfe-ed9d74fed345","kind":"deposit","from":null,"to":"ceb82b19-c04e-4337-8d7f-99d4632ce9b9","amount":"100.00","currency":"EUR","createdAt":"2026-12-16T03:09:50.579Z"}

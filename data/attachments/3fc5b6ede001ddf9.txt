@@ -1,0 +1,7 @@
+GET http://127.0.0.1:41303/accounts/5dacc1c6-340a-4d70-aff3-41e8cfe69a31/transactions
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+[{"id":"5c7817d2-eefc-4bf5-890a-662a25d93e58","kind":"deposit","from":null,"to":"5dacc1c6-340a-4d70-aff3-41e8cfe69a31","amount":"50.00","currency":"EUR","createdAt":"2026-12-16T03:09:50.779Z","entry":"50.00"},{"id":"0c450bb6-a843-4260-919b-29fd01339ca5","kind":"transfer","from":"5dacc1c6-340a-4d70-aff3-41e8cfe69a31","to":"9257e80d-2efd-4cd8-bfdc-005befa39494","amount":"20.00","currency":"EUR","createdAt":"2026-12-16T03:09:50.788Z","entry":"-20.00"}]

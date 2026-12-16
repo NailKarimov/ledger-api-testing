@@ -1,8 +1,0 @@
-POST http://127.0.0.1:46221/accounts/39565dff-fafd-4663-8ed5-50b7c0824ca8/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"100"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"162244bf-0549-4df9-9572-b4d64b54a4be","kind":"deposit","from":null,"to":"39565dff-fafd-4663-8ed5-50b7c0824ca8","amount":"100.00","currency":"EUR","createdAt":"2026-12-15T03:12:40.734Z"}

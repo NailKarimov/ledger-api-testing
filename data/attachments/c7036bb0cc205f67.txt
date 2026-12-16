@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35205/accounts/bed6a84b-770f-4f21-9e87-0be22e076edf/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (12 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"b864adba-fac5-4098-a063-df00a687c8d8","kind":"deposit","from":null,"to":"bed6a84b-770f-4f21-9e87-0be22e076edf","amount":"30.00","currency":"EUR","createdAt":"2026-12-16T03:09:49.642Z"}

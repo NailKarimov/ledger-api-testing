@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35205/accounts/145813fc-6fd5-43a7-bae6-39d17d16294c/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (16 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"3cd9f686-845e-4f53-b3bb-dd58fe323c52","kind":"deposit","from":null,"to":"145813fc-6fd5-43a7-bae6-39d17d16294c","amount":"30.00","currency":"EUR","createdAt":"2026-12-16T03:09:49.970Z"}
