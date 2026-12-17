@@ -1,0 +1,8 @@
+POST http://127.0.0.1:45987/accounts/fbab2b32-1381-43b5-8b30-9648d0cc541f/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c9b7f669-d6d8-48eb-bd41-fd725a543fc1","kind":"deposit","from":null,"to":"fbab2b32-1381-43b5-8b30-9648d0cc541f","amount":"10.00","currency":"EUR","createdAt":"2026-12-17T03:09:23.248Z"}

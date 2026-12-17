@@ -1,7 +1,0 @@
-GET http://127.0.0.1:41303/accounts/b2181f7f-c74a-4139-8788-52196834384d
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (42 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"b2181f7f-c74a-4139-8788-52196834384d","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-16T03:09:49.617Z"}

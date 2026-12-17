@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40113/accounts/d456c692-9389-4d72-942c-b57076e03fe9/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1000000.00"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"98ec7d3c-d4a6-4cf7-9732-11508d367e23","kind":"deposit","from":null,"to":"d456c692-9389-4d72-942c-b57076e03fe9","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-17T03:09:20.027Z"}

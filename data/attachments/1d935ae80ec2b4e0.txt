@@ -1,0 +1,7 @@
+GET http://127.0.0.1:40113/accounts/112cc3b0-e7bf-4fe6-88a5-bde96af06777
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"112cc3b0-e7bf-4fe6-88a5-bde96af06777","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-17T03:09:19.626Z"}

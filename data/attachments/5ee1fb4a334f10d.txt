@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40237/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-02f0d67c-fccd-46a5-84bc-c3d96b03cff3","Content-Type":"application/json"}
-Request body: {"from":"e96263d6-7339-4849-817a-c889d5abfd65","to":"aba425c5-f6e6-47b5-b9a2-9397202f6618","amount":"50"}
-Status: 404 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":404,"error":"not_found","message":"account not found"}

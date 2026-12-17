@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40237/accounts/7929023c-88d8-42bc-9147-3922a5d5f803/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"50"}
-Status: 201 (12 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"fa2a23d2-476f-4db9-8e7c-6b27571cc87c","kind":"deposit","from":null,"to":"7929023c-88d8-42bc-9147-3922a5d5f803","amount":"50.00","currency":"EUR","createdAt":"2026-12-16T03:09:55.094Z"}
