@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36177/accounts/b23dd661-2fff-4ada-92d5-996ce1a27b77/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ebee5851-be4a-4e7c-8e1d-58f8d5181d01","kind":"deposit","from":null,"to":"b23dd661-2fff-4ada-92d5-996ce1a27b77","amount":"1.00","currency":"EUR","createdAt":"2026-12-18T03:09:34.253Z"}

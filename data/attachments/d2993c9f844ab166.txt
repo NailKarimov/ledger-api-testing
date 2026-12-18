@@ -1,8 +1,0 @@
-POST http://127.0.0.1:35665/accounts/cad3b357-fa3f-47d1-a255-3ff23c9c3463/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"1"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"b6484ece-e1d4-435c-8df8-2ccc5c5be481","kind":"deposit","from":null,"to":"cad3b357-fa3f-47d1-a255-3ff23c9c3463","amount":"1.00","currency":"EUR","createdAt":"2026-12-17T03:09:19.980Z"}
