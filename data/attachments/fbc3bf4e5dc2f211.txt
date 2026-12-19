@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34589/accounts/fabef5d6-cc3e-4101-9528-339911bfac0f/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1000000.00"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"14caa42d-b2c0-45b7-b9f3-021a891da733","kind":"deposit","from":null,"to":"fabef5d6-cc3e-4101-9528-339911bfac0f","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-19T03:09:10.430Z"}

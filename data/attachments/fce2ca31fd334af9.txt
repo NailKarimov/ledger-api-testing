@@ -1,7 +1,0 @@
-GET http://127.0.0.1:44543/accounts/d9c4b32d-e0e8-44ef-a49a-1179baeea0a6
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (13 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"d9c4b32d-e0e8-44ef-a49a-1179baeea0a6","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-18T03:09:33.576Z"}

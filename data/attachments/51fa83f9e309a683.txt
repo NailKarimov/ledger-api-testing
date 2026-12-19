@@ -1,9 +1,0 @@
-POST http://127.0.0.1:42511/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
-Request body: {"from":"5ae82a3d-e30e-4f84-af24-67dda8504182","to":"3b602c22-4626-4126-b5d1-521db8e29421","amount":"1"}
-Status: 401 (4 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="token expired"
-Body:
-{"status":401,"error":"invalid_token","message":"token expired"}

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:36177/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-1f6b90f4-14ba-433f-aad2-9c9df68fdc8e","Content-Type":"application/json"}
-Request body: {"from":"7063914d-f348-4116-b604-f72ae8434987","to":"fcd16a81-0c73-48bb-b4aa-8848e2318c86","amount":"10"}
-Status: 422 (178 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":422,"error":"insufficient_funds","message":"not enough money on the source account"}
