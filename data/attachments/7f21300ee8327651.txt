@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43879/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-1d5be250-07e7-4570-8ac9-521d08c9be63","Content-Type":"application/json"}
+Request body: {"from":"21fbbb21-d865-466e-be69-213c7a4b755c","to":"7569ed13-8bd3-4392-b0ef-bca3a58760a2","amount":"10"}
+Status: 422 (165 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":422,"error":"insufficient_funds","message":"not enough money on the source account"}

@@ -1,7 +1,0 @@
-GET http://127.0.0.1:34589/accounts/2629e769-220a-466a-9a6a-c2ff88de04b7/transactions
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (7 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-[{"id":"398968e4-d01b-4943-983a-99857c1c21b8","kind":"deposit","from":null,"to":"2629e769-220a-466a-9a6a-c2ff88de04b7","amount":"50.00","currency":"EUR","createdAt":"2026-12-19T03:09:10.921Z","entry":"50.00"},{"id":"76d6a8c2-c42d-4b5e-84b1-88a3935bec25","kind":"transfer","from":"2629e769-220a-466a-9a6a-c2ff88de04b7","to":"1fe6c965-2478-4777-bbd6-453eb2e2b243","amount":"20.00","currency":"EUR","createdAt":"2026-12-19T03:09:10.932Z","entry":"-20.00"}]
