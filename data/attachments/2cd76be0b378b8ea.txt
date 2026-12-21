@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43233/accounts/ab121c61-b86c-453a-8ec6-9b7764579883/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"3b8743b6-1c72-4bf0-897c-8290aed794f5","kind":"deposit","from":null,"to":"ab121c61-b86c-453a-8ec6-9b7764579883","amount":"10.00","currency":"EUR","createdAt":"2026-12-21T03:10:53.323Z"}

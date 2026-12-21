@@ -1,9 +1,0 @@
-POST http://127.0.0.1:38527/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
-Request body: {"from":"c8dcdcc7-4a47-46f4-8a14-58460d64a84a","to":"725064b5-3188-4d29-ad0b-2567e09d017a","amount":"1"}
-Status: 401 (2 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="token is invalid"
-Body:
-{"status":401,"error":"invalid_token","message":"token is invalid"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40241/accounts/b7251f07-a04c-4f27-a307-d60d8834c37e/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"e63c4791-4128-47ed-ba27-17c1271d67df","kind":"deposit","from":null,"to":"b7251f07-a04c-4f27-a307-d60d8834c37e","amount":"10.00","currency":"EUR","createdAt":"2026-12-21T03:10:48.261Z"}

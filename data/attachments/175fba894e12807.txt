@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40241/accounts/a58840ee-df16-4292-90f7-27857ea5affe/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"07b54c8b-d26e-43b0-be94-5f76cabd7688","kind":"deposit","from":null,"to":"a58840ee-df16-4292-90f7-27857ea5affe","amount":"100.00","currency":"EUR","createdAt":"2026-12-21T03:10:48.201Z"}
