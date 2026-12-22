@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40241/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"from":"b7251f07-a04c-4f27-a307-d60d8834c37e","to":"3f2fb9fa-603c-47c1-98b8-bddd867692e4","amount":"1"}
-Status: 400 (6 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":400,"error":"idempotency_key_required","message":"Idempotency-Key header (8–100 characters) is required"}

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40241/accounts/bc6a3651-ec96-417c-b6f6-461e300d2d66/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"30"}
-Status: 201 (8 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"db37be85-98f8-42a9-8eff-3c2d15216773","kind":"deposit","from":null,"to":"bc6a3651-ec96-417c-b6f6-461e300d2d66","amount":"30.00","currency":"EUR","createdAt":"2026-12-21T03:10:47.868Z"}

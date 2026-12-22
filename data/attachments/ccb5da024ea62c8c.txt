@@ -1,0 +1,7 @@
+GET http://127.0.0.1:42783/accounts/edda5ed3-c307-4469-b62a-3360ec8d6b8c
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (1 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"edda5ed3-c307-4469-b62a-3360ec8d6b8c","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-22T03:10:16.049Z"}

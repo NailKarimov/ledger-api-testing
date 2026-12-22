@@ -1,9 +1,0 @@
-POST http://127.0.0.1:43233/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"k-12345678","Content-Type":"application/json"}
-Request body: {"from":"ffd4047f-f5a0-4b4c-b359-819343f6e4e0","to":"3fd5d70d-7e6d-4b4f-a429-fc19a030e324","amount":"1"}
-Status: 401 (2 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim aud is invalid"
-Body:
-{"status":401,"error":"invalid_token","message":"claim aud is invalid"}
