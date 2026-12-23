@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38521/accounts/c60c6db6-16db-4366-87e6-413ba537359e/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"9f84e8be-4082-4c46-b7c7-dbd47cd9070d","kind":"deposit","from":null,"to":"c60c6db6-16db-4366-87e6-413ba537359e","amount":"30.00","currency":"EUR","createdAt":"2026-12-23T03:09:57.452Z"}

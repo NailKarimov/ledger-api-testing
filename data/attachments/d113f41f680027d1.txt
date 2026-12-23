@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38521/accounts/be9610ac-20bc-47a8-a1db-f7de289270cd/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"76166120-4879-425e-94ee-7c0a3be50c1e","kind":"deposit","from":null,"to":"be9610ac-20bc-47a8-a1db-f7de289270cd","amount":"30.00","currency":"EUR","createdAt":"2026-12-23T03:09:57.710Z"}

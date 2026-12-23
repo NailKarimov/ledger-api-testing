@@ -1,8 +1,0 @@
-POST http://127.0.0.1:41189/accounts/2992d0f6-af17-446e-bd30-d9c0a661985e/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"1000000"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"458c0662-9e8c-46b6-8e58-0c326fd3df2d","kind":"deposit","from":null,"to":"2992d0f6-af17-446e-bd30-d9c0a661985e","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-22T03:10:13.030Z"}

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:39175/accounts/ebee7008-5975-429b-8a34-fc5ad6156500/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"0b7c7c7d-5217-4d41-9d4e-ab8b914f39bc","kind":"deposit","from":null,"to":"ebee7008-5975-429b-8a34-fc5ad6156500","amount":"10.00","currency":"EUR","createdAt":"2026-12-22T03:10:16.050Z"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38521/accounts/727a796c-0f28-45f8-ad13-9b50f9c1e777/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"728f835e-b147-4de2-a008-a82fb78de1df","kind":"deposit","from":null,"to":"727a796c-0f28-45f8-ad13-9b50f9c1e777","amount":"10.00","currency":"EUR","createdAt":"2026-12-23T03:09:58.356Z"}

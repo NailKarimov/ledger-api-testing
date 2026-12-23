@@ -1,7 +1,0 @@
-GET http://127.0.0.1:42783/accounts/93af1fbe-e885-4641-bdde-aa5dd45469bb
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"93af1fbe-e885-4641-bdde-aa5dd45469bb","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-22T03:10:15.859Z"}

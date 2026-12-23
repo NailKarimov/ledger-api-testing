@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38521/accounts/731fdc68-7931-48b8-a802-057939056328/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100.00"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"b1edbcc1-67b5-47fb-ba69-4bf9fadd9f1d","kind":"deposit","from":null,"to":"731fdc68-7931-48b8-a802-057939056328","amount":"100.00","currency":"EUR","createdAt":"2026-12-23T03:09:58.227Z"}

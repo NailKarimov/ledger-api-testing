@@ -1,0 +1,7 @@
+GET http://127.0.0.1:43001/accounts/4d203e08-1ad7-4ca8-8c01-36f333d81348
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"4d203e08-1ad7-4ca8-8c01-36f333d81348","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-23T03:10:03.449Z"}

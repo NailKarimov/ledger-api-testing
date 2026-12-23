@@ -1,0 +1,8 @@
+POST http://127.0.0.1:44269/accounts/7425abf9-dba8-43cd-b573-39dbe21f589d/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"4946bddc-c8df-4571-93c5-70839b794c0d","kind":"deposit","from":null,"to":"7425abf9-dba8-43cd-b573-39dbe21f589d","amount":"10.00","currency":"EUR","createdAt":"2026-12-23T03:09:58.396Z"}

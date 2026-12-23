@@ -1,8 +1,0 @@
-POST http://127.0.0.1:42249/accounts/f88318ca-568b-481f-9faf-afcd48acf58a/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"100"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"aff784bd-33a2-445a-93ab-0e462e39a004","kind":"deposit","from":null,"to":"f88318ca-568b-481f-9faf-afcd48acf58a","amount":"100.00","currency":"EUR","createdAt":"2026-12-22T03:10:12.550Z"}
