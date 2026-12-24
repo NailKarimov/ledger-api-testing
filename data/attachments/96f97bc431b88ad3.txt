@@ -1,0 +1,7 @@
+GET http://127.0.0.1:39861/accounts/c16216e3-9453-4b70-8b91-dbcdc46a85d0
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (1 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c16216e3-9453-4b70-8b91-dbcdc46a85d0","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-24T03:10:06.169Z"}

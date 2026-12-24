@@ -1,0 +1,7 @@
+GET http://127.0.0.1:46461/accounts/1dab3d93-8d63-4473-a815-acfdcc8da319
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (9 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"1dab3d93-8d63-4473-a815-acfdcc8da319","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-24T03:10:02.146Z"}

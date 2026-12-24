@@ -1,0 +1,8 @@
+POST http://127.0.0.1:39917/accounts/9dbe6591-0f16-4f70-8bc4-84361ef3d03c/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"0"}
+Status: 400 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":400,"error":"invalid_amount","message":"amount must be between 0.01 and 1000000"}

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:44269/accounts/645dbbdf-dea3-4ffe-8519-70cd769f4356/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"100"}
-Status: 201 (10 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"cfeec532-4d1f-487e-ad6c-06632c381e4f","kind":"deposit","from":null,"to":"645dbbdf-dea3-4ffe-8519-70cd769f4356","amount":"100.00","currency":"EUR","createdAt":"2026-12-23T03:09:57.088Z"}

@@ -1,7 +1,0 @@
-GET http://127.0.0.1:42121/accounts/dba21538-da49-4ba4-accc-4e7639172002
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (1 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"dba21538-da49-4ba4-accc-4e7639172002","owner":"Alice","currency":"EUR","balance":"0.00","createdAt":"2026-12-23T03:10:03.914Z"}

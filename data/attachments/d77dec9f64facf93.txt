@@ -1,0 +1,8 @@
+POST http://127.0.0.1:39917/accounts/cc6cb137-24ff-4d03-8aec-6e021b639121/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"434a8e0d-afc5-45e7-a3b3-eb3917cb8335","kind":"deposit","from":null,"to":"cc6cb137-24ff-4d03-8aec-6e021b639121","amount":"100.00","currency":"EUR","createdAt":"2026-12-24T03:10:03.181Z"}

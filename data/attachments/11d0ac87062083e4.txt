@@ -1,7 +1,0 @@
-GET http://127.0.0.1:43001/accounts/684a5187-f689-4942-9c65-e2c4b7c461ab
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (2 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"684a5187-f689-4942-9c65-e2c4b7c461ab","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-23T03:10:03.386Z"}
