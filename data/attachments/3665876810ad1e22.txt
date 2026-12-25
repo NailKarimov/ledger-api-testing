@@ -1,0 +1,7 @@
+GET http://127.0.0.1:39483/accounts/e323b343-c43f-435f-963c-95c1afadc636
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"e323b343-c43f-435f-963c-95c1afadc636","owner":"Alice","currency":"EUR","balance":"50.00","createdAt":"2026-12-25T03:09:51.723Z"}

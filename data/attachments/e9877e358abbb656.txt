@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41983/accounts/321c1449-001d-49a1-839e-cf20fd85254e/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"cf685ff2-e265-48cd-89eb-81433680fb47","kind":"deposit","from":null,"to":"321c1449-001d-49a1-839e-cf20fd85254e","amount":"100.00","currency":"EUR","createdAt":"2026-12-25T03:09:45.473Z"}

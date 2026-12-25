@@ -1,0 +1,7 @@
+GET http://127.0.0.1:39483/accounts/f41b7083-76f9-4382-bde0-d3ad789cb2d4
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 404 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":404,"error":"not_found","message":"account not found"}

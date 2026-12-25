@@ -1,8 +1,0 @@
-GET http://127.0.0.1:39861/accounts/f844367d-6ce9-4a5a-80a4-3e03451430c4
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 401 (1 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="token is invalid"
-Body:
-{"status":401,"error":"invalid_token","message":"token is invalid"}

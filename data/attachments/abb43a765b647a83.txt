@@ -1,8 +1,0 @@
-POST http://127.0.0.1:46461/accounts/e760ad3d-fab9-4dfb-a96e-fb572ea60a5e/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"70"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"bbd26d50-72d9-4977-99ea-e64b5da4bd76","kind":"deposit","from":null,"to":"e760ad3d-fab9-4dfb-a96e-fb572ea60a5e","amount":"70.00","currency":"EUR","createdAt":"2026-12-24T03:10:02.777Z"}
