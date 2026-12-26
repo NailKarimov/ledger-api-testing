@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38249/accounts/74e29444-30e5-4650-92ea-d6359a4780a7/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ec897863-d2ba-419c-a5ad-39453900eea1","kind":"deposit","from":null,"to":"74e29444-30e5-4650-92ea-d6359a4780a7","amount":"70.00","currency":"EUR","createdAt":"2026-12-26T03:08:52.782Z"}

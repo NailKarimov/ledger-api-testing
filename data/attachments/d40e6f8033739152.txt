@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43983/accounts/ddceff03-932e-4054-a23c-039894649981/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (9 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"bcea58d4-01b4-44fa-b22f-c9e9e2265e50","kind":"deposit","from":null,"to":"ddceff03-932e-4054-a23c-039894649981","amount":"50.00","currency":"EUR","createdAt":"2026-12-26T03:08:56.664Z"}

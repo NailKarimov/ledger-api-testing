@@ -1,8 +1,0 @@
-POST http://127.0.0.1:39483/accounts/f717dcfc-452a-4557-aad7-c6e7a3ca0984/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (16 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"ca1f295e-b2c8-4efd-ba06-ce556a5fad53","kind":"deposit","from":null,"to":"f717dcfc-452a-4557-aad7-c6e7a3ca0984","amount":"10.00","currency":"EUR","createdAt":"2026-12-25T03:09:52.170Z"}

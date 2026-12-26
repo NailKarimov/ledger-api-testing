@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38249/accounts/c94daeae-788a-4c2e-8cd1-1b3643d3a555/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"40eb6952-c48f-47b7-adb4-3aa203ea62e7","kind":"deposit","from":null,"to":"c94daeae-788a-4c2e-8cd1-1b3643d3a555","amount":"30.00","currency":"EUR","createdAt":"2026-12-26T03:08:52.754Z"}

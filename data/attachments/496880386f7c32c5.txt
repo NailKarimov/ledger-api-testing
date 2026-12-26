@@ -1,0 +1,7 @@
+GET http://127.0.0.1:38249/accounts/0370390b-82e2-4013-8459-69202751bccf
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"0370390b-82e2-4013-8459-69202751bccf","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-26T03:08:52.056Z"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38249/accounts/fa222d32-efa3-499b-b2a1-721cc6bf0fab/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (16 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"84e25dcb-0e16-4167-bc43-ee6fff53b1aa","kind":"deposit","from":null,"to":"fa222d32-efa3-499b-b2a1-721cc6bf0fab","amount":"100.00","currency":"EUR","createdAt":"2026-12-26T03:08:52.359Z"}

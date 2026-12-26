@@ -1,0 +1,8 @@
+POST http://127.0.0.1:46825/accounts/a019dba8-a979-4fa6-baf0-7a62d9122843/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c98c1331-fba1-4c60-9309-441ad566605e","kind":"deposit","from":null,"to":"a019dba8-a979-4fa6-baf0-7a62d9122843","amount":"100.00","currency":"EUR","createdAt":"2026-12-26T03:08:53.326Z"}

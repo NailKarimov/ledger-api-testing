@@ -1,9 +1,0 @@
-POST http://127.0.0.1:39483/accounts/e799de58-8cc6-4f1a-9258-7156f9e130d8/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"1000"}
-Status: 403 (7 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="insufficient_scope", scope="deposits:write"
-Body:
-{"status":403,"error":"insufficient_scope","message":"requires scope deposits:write"}

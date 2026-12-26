@@ -1,8 +1,0 @@
-POST http://127.0.0.1:42657/transfers
-Query: {}
-Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-44a867bf-6082-4ec1-bb8c-2fca8a77def3","Content-Type":"application/json"}
-Request body: {"from":"795d09d4-fc70-4b38-b97f-9cd95058813d","to":"795d09d4-fc70-4b38-b97f-9cd95058813d","amount":"1"}
-Status: 400 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":400,"error":"same_account","message":"from and to must differ"}
