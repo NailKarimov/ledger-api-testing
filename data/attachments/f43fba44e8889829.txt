@@ -1,0 +1,8 @@
+POST http://127.0.0.1:35321/token
+Query: {}
+Headers: {"Content-Type":"application/x-www-form-urlencoded"}
+Request body: grant_type=authorization_code&client_id=ledger-web&code=***&redirect_uri=http%3A%2F%2F127.0.0.1%3A5173%2Fcallback&code_verifier=***
+Status: 200 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"access_token":"eyJhbGciOiJFUzI1NiIsImtpZCI6ImstM2FlMzk3NjkiLCJ0eXAiOiJhdCtqd3QifQ.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjM1MzIxIiwic3ViIjoiYWxpY2UiLCJhdWQiOiJsZWRnZXItYXBpIiwiY2xpZW50X2lkIjoibGVkZ2VyLXdlYiIsInNjb3BlIjoiYWNjb3VudHM6cmVhZCIsImlhdCI6MTc5ODM0MTAxOCwiZXhwIjoxNzk4MzQxOTE4LCJqdGkiOiJhNGIwNjMwNS0wZmYzLTQzZDYtOWU0OC02ZTM1NTVmNmY0NjIifQ.***","token_type":"Bearer","expires_in":900,"scope":"accounts:read","refresh_token":"***"}

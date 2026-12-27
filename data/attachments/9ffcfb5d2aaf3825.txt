@@ -1,0 +1,7 @@
+GET http://127.0.0.1:33963/accounts/c6d4643f-aa7d-4938-a9e5-e051f0647f69
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"c6d4643f-aa7d-4938-a9e5-e051f0647f69","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2026-12-27T03:10:11.706Z"}

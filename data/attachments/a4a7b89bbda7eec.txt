@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34303/accounts/ce06dfff-3393-46fc-a6d2-f48477053c27/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"51040b79-1abc-4759-9713-48c15baf8e90","kind":"deposit","from":null,"to":"ce06dfff-3393-46fc-a6d2-f48477053c27","amount":"1.00","currency":"EUR","createdAt":"2026-12-27T03:10:13.292Z"}
