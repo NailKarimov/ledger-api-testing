@@ -1,0 +1,7 @@
+GET http://127.0.0.1:43939/accounts/ebbdd4ea-db1a-4207-b659-72944554d263
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ebbdd4ea-db1a-4207-b659-72944554d263","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-28T03:11:03.508Z"}

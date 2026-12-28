@@ -1,8 +1,0 @@
-POST http://127.0.0.1:34303/accounts/f158a929-2921-4c30-8073-35201b1ea563/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"30"}
-Status: 201 (7 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"0e4e73d0-cee6-4ef7-8487-799cc3a7ae8a","kind":"deposit","from":null,"to":"f158a929-2921-4c30-8073-35201b1ea563","amount":"30.00","currency":"EUR","createdAt":"2026-12-27T03:10:13.160Z"}

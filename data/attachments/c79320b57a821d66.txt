@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40045/accounts/21cd369c-277d-49bf-b349-3296bba1f675/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ebe02cfe-d3f9-4338-8b4e-0c4a8582707a","kind":"deposit","from":null,"to":"21cd369c-277d-49bf-b349-3296bba1f675","amount":"70.00","currency":"EUR","createdAt":"2026-12-28T03:10:58.675Z"}

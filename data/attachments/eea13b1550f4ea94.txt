@@ -1,0 +1,8 @@
+GET http://127.0.0.1:34083/accounts/b9aaa521-915a-47f7-8d5d-0ae93cad6cbb
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 401 (4 ms)
+Content-Type: application/json; charset=utf-8
+WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="claim typ is invalid"
+Body:
+{"status":401,"error":"invalid_token","message":"claim typ is invalid"}

@@ -1,8 +1,0 @@
-POST http://127.0.0.1:41181/accounts/da5ad1ae-1080-4065-9fdb-820f49305360/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (5 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"71ac8787-ad4c-4419-a1a4-731ddb16d16e","kind":"deposit","from":null,"to":"da5ad1ae-1080-4065-9fdb-820f49305360","amount":"10.00","currency":"EUR","createdAt":"2026-12-27T03:10:18.473Z"}

@@ -1,0 +1,8 @@
+POST http://127.0.0.1:42999/accounts
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"owner":"B","currency":"EUR"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"fc9f4533-f711-4a43-9f6b-d09824dd4e1d","owner":"B","currency":"EUR","balance":"0.00","createdAt":"2026-12-28T03:10:58.907Z"}

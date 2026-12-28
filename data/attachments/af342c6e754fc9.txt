@@ -1,8 +1,0 @@
-POST http://127.0.0.1:41181/accounts/ef44478d-cf95-4241-aa64-a3e7743e943a/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (7 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"7b188e67-2341-4515-847d-b1e4dd83384e","kind":"deposit","from":null,"to":"ef44478d-cf95-4241-aa64-a3e7743e943a","amount":"10.00","currency":"EUR","createdAt":"2026-12-27T03:10:18.858Z"}

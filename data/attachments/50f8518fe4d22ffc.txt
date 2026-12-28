@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43939/accounts/988f44b7-1609-4dc2-bad1-af0c20ecef76/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"0c826335-a276-408e-9dba-8d923ba4326e","kind":"deposit","from":null,"to":"988f44b7-1609-4dc2-bad1-af0c20ecef76","amount":"50.00","currency":"EUR","createdAt":"2026-12-28T03:11:03.395Z"}

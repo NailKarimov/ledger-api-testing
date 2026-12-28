@@ -1,0 +1,8 @@
+POST http://127.0.0.1:40045/accounts/57413339-a809-49be-9e78-bb690bc96984/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100.50"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"73318acd-af84-434e-912c-5ec92e98684c","kind":"deposit","from":null,"to":"57413339-a809-49be-9e78-bb690bc96984","amount":"100.50","currency":"EUR","createdAt":"2026-12-28T03:10:58.856Z"}
