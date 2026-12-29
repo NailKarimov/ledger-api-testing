@@ -1,8 +1,0 @@
-POST http://127.0.0.1:42999/accounts/aeed64df-1443-4aeb-b547-d3935129605d/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"100"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"94ea7cc8-17aa-4699-be56-04cbdd52eecd","kind":"deposit","from":null,"to":"aeed64df-1443-4aeb-b547-d3935129605d","amount":"100.00","currency":"EUR","createdAt":"2026-12-28T03:10:59.126Z"}

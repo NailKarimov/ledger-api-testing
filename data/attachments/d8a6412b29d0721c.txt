@@ -1,8 +1,0 @@
-POST http://127.0.0.1:43939/accounts/ebbdd4ea-db1a-4207-b659-72944554d263/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (8 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"6da6a33b-a270-45b0-bbdc-221f45f3838a","kind":"deposit","from":null,"to":"ebbdd4ea-db1a-4207-b659-72944554d263","amount":"10.00","currency":"EUR","createdAt":"2026-12-28T03:11:03.511Z"}

@@ -1,8 +1,0 @@
-GET http://127.0.0.1:34083/accounts/017809d9-e106-4bd6-979a-f7fc39bb4e70
-Query: {}
-Headers: {"Authorization":"Basic ***"}
-Status: 401 (1 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="malformed Authorization header"
-Body:
-{"status":401,"error":"invalid_token","message":"malformed Authorization header"}

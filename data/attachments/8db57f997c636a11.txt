@@ -1,8 +1,0 @@
-POST http://127.0.0.1:40045/accounts/fcc42e57-7d02-442b-ae60-d26ab25a7d78/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"0.01"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"7f09f322-06de-4fc7-a339-d3c53be3c1cd","kind":"deposit","from":null,"to":"fcc42e57-7d02-442b-ae60-d26ab25a7d78","amount":"0.01","currency":"EUR","createdAt":"2026-12-28T03:10:58.900Z"}

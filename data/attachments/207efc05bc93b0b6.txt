@@ -1,0 +1,8 @@
+POST http://127.0.0.1:42533/accounts/240e559b-5fd7-4f6e-a2de-2be5f639c317/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1000000.00"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"9c0b86da-b022-4ddc-a786-aa91687cf112","kind":"deposit","from":null,"to":"240e559b-5fd7-4f6e-a2de-2be5f639c317","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-29T03:12:42.251Z"}

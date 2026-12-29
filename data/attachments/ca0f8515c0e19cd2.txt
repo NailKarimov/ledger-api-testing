@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41977/accounts/ea894ccb-3fde-4c27-a3ed-f18d732965c7/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"1000000"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"1913c452-ab20-459e-b8d3-8eec2ca29eda","kind":"deposit","from":null,"to":"ea894ccb-3fde-4c27-a3ed-f18d732965c7","amount":"1000000.00","currency":"EUR","createdAt":"2026-12-29T03:12:42.235Z"}

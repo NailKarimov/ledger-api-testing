@@ -1,8 +1,0 @@
-POST http://127.0.0.1:34083/accounts/f46c50cc-9233-46c3-b59a-87e7e59c5c92/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"4acdf9cf-b2e3-46c0-9533-bfa3f16fb8bb","kind":"deposit","from":null,"to":"f46c50cc-9233-46c3-b59a-87e7e59c5c92","amount":"10.00","currency":"EUR","createdAt":"2026-12-28T03:11:03.733Z"}

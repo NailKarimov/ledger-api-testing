@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41977/accounts/b86a9f71-3c83-420f-9da1-e998824eeb4f/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 404 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":404,"error":"not_found","message":"account not found"}

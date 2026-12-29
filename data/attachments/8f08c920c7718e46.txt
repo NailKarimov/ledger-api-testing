@@ -1,8 +1,0 @@
-GET http://127.0.0.1:43939/accounts/d2460a4c-c043-4228-bf94-5278d0515b24
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 401 (1 ms)
-Content-Type: application/json; charset=utf-8
-WWW-Authenticate: Bearer realm="ledger-api", error="invalid_token", error_description="token expired"
-Body:
-{"status":401,"error":"invalid_token","message":"token expired"}
