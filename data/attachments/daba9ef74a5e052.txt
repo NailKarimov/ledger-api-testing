@@ -1,0 +1,8 @@
+POST http://127.0.0.1:37015/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-e9c60321-5db0-4932-9e7b-f7c56c075156","Content-Type":"application/json"}
+Request body: {"from":"a7f79ec4-3d06-40e6-bc99-4d4216ce367d","to":"f894c687-a0d0-45d6-9b91-b515a8b1eff4","amount":"1"}
+Status: 409 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":409,"error":"currency_mismatch","message":"cannot transfer EUR to a USD account"}

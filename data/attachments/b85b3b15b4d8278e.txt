@@ -1,0 +1,8 @@
+POST http://127.0.0.1:37015/accounts
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"owner":"C","currency":"EUR"}
+Status: 201 (2 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"75f6dec0-a64f-4a98-bee3-7ee47c5d452b","owner":"C","currency":"EUR","balance":"0.00","createdAt":"2026-12-30T03:09:57.578Z"}

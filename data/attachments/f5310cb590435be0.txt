@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41169/accounts/77234284-df58-489d-8365-653ea2e71b8b/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"bc65f5fc-b6ba-4f41-bf22-b6b5359ccc5a","kind":"deposit","from":null,"to":"77234284-df58-489d-8365-653ea2e71b8b","amount":"10.00","currency":"EUR","createdAt":"2026-12-30T03:10:00.429Z"}

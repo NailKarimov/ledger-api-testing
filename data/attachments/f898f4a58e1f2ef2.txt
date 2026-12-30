@@ -1,8 +1,0 @@
-POST http://127.0.0.1:45451/accounts/9143523a-df5f-411a-aa49-1a51e6fe3166/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"d29ec19d-5fe9-4bd3-bd18-42fcb30adf0c","kind":"deposit","from":null,"to":"9143523a-df5f-411a-aa49-1a51e6fe3166","amount":"10.00","currency":"EUR","createdAt":"2026-12-29T03:12:45.255Z"}

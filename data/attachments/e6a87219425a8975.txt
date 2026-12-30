@@ -1,8 +1,0 @@
-POST http://127.0.0.1:41977/accounts/a143a76d-fe30-491b-94ae-dddd38a9444e/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"30"}
-Status: 201 (4 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"b34e8cff-a3ad-487f-a7d4-969165ab1cb6","kind":"deposit","from":null,"to":"a143a76d-fe30-491b-94ae-dddd38a9444e","amount":"30.00","currency":"EUR","createdAt":"2026-12-29T03:12:42.045Z"}
