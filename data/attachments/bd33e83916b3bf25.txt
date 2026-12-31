@@ -1,8 +1,0 @@
-POST http://127.0.0.1:38843/accounts/90097cbc-53ac-46d4-9c06-13991c03f234/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"10"}
-Status: 201 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"be530124-f051-43f0-91e5-605c10e02fc3","kind":"deposit","from":null,"to":"90097cbc-53ac-46d4-9c06-13991c03f234","amount":"10.00","currency":"EUR","createdAt":"2026-12-30T03:10:00.403Z"}

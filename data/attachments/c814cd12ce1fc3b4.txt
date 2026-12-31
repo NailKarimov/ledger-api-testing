@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43353/accounts/4559b796-65e6-424c-bbb4-4621c19c3069/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"30"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"45363d51-848d-4953-bfd2-e2f3da8427bc","kind":"deposit","from":null,"to":"4559b796-65e6-424c-bbb4-4621c19c3069","amount":"30.00","currency":"EUR","createdAt":"2026-12-31T03:10:10.429Z"}

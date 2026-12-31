@@ -1,0 +1,8 @@
+POST http://127.0.0.1:43353/accounts/bad2525a-b2ff-47ef-a57f-674f2e259e80/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (10 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ee531f6a-b3dd-4b76-a901-89658c376b7b","kind":"deposit","from":null,"to":"bad2525a-b2ff-47ef-a57f-674f2e259e80","amount":"100.00","currency":"EUR","createdAt":"2026-12-31T03:10:09.539Z"}

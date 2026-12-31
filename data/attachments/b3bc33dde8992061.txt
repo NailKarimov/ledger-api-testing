@@ -1,8 +1,0 @@
-POST http://127.0.0.1:37015/accounts/35d3b2c3-a96b-40db-b72b-0f1e0cc1665c/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"100"}
-Status: 201 (6 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"03076821-abee-4a08-9101-c9f5a6e1ae59","kind":"deposit","from":null,"to":"35d3b2c3-a96b-40db-b72b-0f1e0cc1665c","amount":"100.00","currency":"EUR","createdAt":"2026-12-30T03:09:56.862Z"}

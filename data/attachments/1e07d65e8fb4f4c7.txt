@@ -1,0 +1,8 @@
+POST http://127.0.0.1:37237/accounts/d7e77c70-5363-4421-9f70-1e896c611293/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"994fc56e-28e4-47d6-9350-8092d3faf7b3","kind":"deposit","from":null,"to":"d7e77c70-5363-4421-9f70-1e896c611293","amount":"10.00","currency":"EUR","createdAt":"2026-12-31T03:10:11.199Z"}
