@@ -1,0 +1,8 @@
+POST http://127.0.0.1:32881/accounts/ac22d18d-ddab-469a-ad71-c52698e86415/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"e12273ca-ecf9-4c7e-a71b-41da6c056463","kind":"deposit","from":null,"to":"ac22d18d-ddab-469a-ad71-c52698e86415","amount":"70.00","currency":"EUR","createdAt":"2027-01-01T03:10:39.020Z"}

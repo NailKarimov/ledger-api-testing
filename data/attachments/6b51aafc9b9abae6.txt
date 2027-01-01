@@ -1,0 +1,8 @@
+POST http://127.0.0.1:39587/accounts/ccb2dce7-077c-47d2-91db-da61f8dfb075/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"01ef7f50-8192-496a-8d59-c208cd4e70ee","kind":"deposit","from":null,"to":"ccb2dce7-077c-47d2-91db-da61f8dfb075","amount":"50.00","currency":"EUR","createdAt":"2027-01-01T03:10:41.879Z"}

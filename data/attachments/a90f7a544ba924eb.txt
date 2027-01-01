@@ -1,0 +1,8 @@
+POST http://127.0.0.1:41617/accounts/ec685f2d-2692-476e-a551-088fc0ccb119/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"100"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"124c772e-483e-4397-84db-1b388c103fd5","kind":"deposit","from":null,"to":"ec685f2d-2692-476e-a551-088fc0ccb119","amount":"100.00","currency":"EUR","createdAt":"2027-01-01T03:10:39.444Z"}

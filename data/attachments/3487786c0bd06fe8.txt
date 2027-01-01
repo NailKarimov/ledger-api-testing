@@ -1,0 +1,8 @@
+POST http://127.0.0.1:39587/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-4a0f27ab-59c1-4622-9e06-ace9c4efe584","Content-Type":"application/json"}
+Request body: {"from":"1528b280-b06d-4f35-a11b-f3d829135e83","to":"0317407c-4367-47ff-a713-7584f4a8fdde","amount":"50"}
+Status: 404 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"status":404,"error":"not_found","message":"account not found"}

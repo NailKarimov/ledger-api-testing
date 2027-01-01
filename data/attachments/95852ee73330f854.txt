@@ -1,7 +1,0 @@
-GET http://127.0.0.1:43647/accounts/aad40018-1186-4c3a-bcfa-233bb8261b67
-Query: {}
-Headers: {"Authorization":"Bearer ***"}
-Status: 200 (3 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"id":"aad40018-1186-4c3a-bcfa-233bb8261b67","owner":"Alice","currency":"EUR","balance":"10.00","createdAt":"2026-12-31T03:10:16.033Z"}
