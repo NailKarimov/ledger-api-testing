@@ -1,0 +1,8 @@
+POST http://127.0.0.1:38883/accounts/fdb2deeb-4571-4852-9aed-86b225b3ed32/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"70"}
+Status: 201 (7 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"29e2786a-8199-4e4d-81c9-c0a9a17b3ed8","kind":"deposit","from":null,"to":"fdb2deeb-4571-4852-9aed-86b225b3ed32","amount":"70.00","currency":"EUR","createdAt":"2027-01-02T03:09:07.422Z"}

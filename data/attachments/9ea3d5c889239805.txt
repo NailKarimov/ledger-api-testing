@@ -1,0 +1,8 @@
+POST http://127.0.0.1:34677/accounts/c197852e-738a-41a1-87c7-406a06a5a055/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"0.01"}
+Status: 201 (5 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"92d9e8b8-05e6-470b-884f-1330502937ec","kind":"deposit","from":null,"to":"c197852e-738a-41a1-87c7-406a06a5a055","amount":"0.01","currency":"EUR","createdAt":"2027-01-02T03:09:07.662Z"}

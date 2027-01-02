@@ -1,8 +1,0 @@
-POST http://127.0.0.1:41617/accounts/5c40ae8c-9fe0-4efc-9439-4445cb0df782/deposits
-Query: {}
-Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
-Request body: {"amount":"1e3"}
-Status: 400 (2 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"status":400,"error":"invalid_amount","message":"amount must be a decimal string with at most 2 places, e.g. \"10.50\""}

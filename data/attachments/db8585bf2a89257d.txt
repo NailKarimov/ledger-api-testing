@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36735/accounts/e2769a0b-19b7-48a4-b11c-dd6ee1faf587/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"50"}
+Status: 201 (10 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"6e28ffbd-15a5-4b01-a7d7-dcc16037bf2f","kind":"deposit","from":null,"to":"e2769a0b-19b7-48a4-b11c-dd6ee1faf587","amount":"50.00","currency":"EUR","createdAt":"2027-01-02T03:09:12.857Z"}

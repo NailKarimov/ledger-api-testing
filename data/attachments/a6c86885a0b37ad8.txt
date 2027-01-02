@@ -1,0 +1,8 @@
+POST http://127.0.0.1:36735/accounts/fa3b95be-d161-4add-905e-9927eaa3be4c/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (4 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"f625032e-1e3b-4e0d-b4a7-8a4817c37d67","kind":"deposit","from":null,"to":"fa3b95be-d161-4add-905e-9927eaa3be4c","amount":"10.00","currency":"EUR","createdAt":"2027-01-02T03:09:13.656Z"}

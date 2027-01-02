@@ -1,0 +1,9 @@
+POST http://127.0.0.1:36735/transfers
+Query: {}
+Headers: {"Authorization":"Bearer ***","Idempotency-Key":"qa-1b94ad77-f2f1-4fa7-938a-8483edcf18c5","Content-Type":"application/json"}
+Request body: {"from":"9c46a593-0c29-4219-a3b6-3b47ccc04142","to":"3c4b5a3f-15bc-4d04-aac1-aa2f40348e1c","amount":"1"}
+Status: 403 (1 ms)
+Content-Type: application/json; charset=utf-8
+WWW-Authenticate: Bearer realm="ledger-api", error="insufficient_scope", scope="transfers:write"
+Body:
+{"status":403,"error":"insufficient_scope","message":"requires scope transfers:write"}

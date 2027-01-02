@@ -1,0 +1,7 @@
+GET http://127.0.0.1:34677/accounts/5143842c-dda2-495a-a47b-f46b4a1a988f
+Query: {}
+Headers: {"Authorization":"Bearer ***"}
+Status: 200 (6 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"5143842c-dda2-495a-a47b-f46b4a1a988f","owner":"Bob","currency":"USD","balance":"0.00","createdAt":"2027-01-02T03:09:06.219Z"}

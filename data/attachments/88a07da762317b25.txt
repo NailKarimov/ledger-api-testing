@@ -1,0 +1,8 @@
+POST http://127.0.0.1:42559/accounts/bbeac878-faed-496e-906e-196212732f5b/deposits
+Query: {}
+Headers: {"Authorization":"Bearer ***","Content-Type":"application/json"}
+Request body: {"amount":"10"}
+Status: 201 (3 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"id":"ec169674-f49e-4d35-9dfa-0e8d7929aab8","kind":"deposit","from":null,"to":"bbeac878-faed-496e-906e-196212732f5b","amount":"10.00","currency":"EUR","createdAt":"2027-01-02T03:09:13.959Z"}
